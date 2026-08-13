@@ -1,0 +1,315 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>🛍️ Shopping Hub</h1>
+        <p>All Your Favorite Shopping Websites in One Place</p>
+    </header>
+
+    <!-- Featured Shopping Deals -->
+<section class="featured">
+
+    <h2>🔥 Featured Shopping Deals</h2>
+
+    <div class="featured-container">
+
+        <!-- Amazon -->
+        <div class="featured-card">
+            <div class="featured-icon">🛍️</div>
+            <h3>Amazon Deals</h3>
+            <p>Explore the latest products and amazing offers.</p>
+
+            <a href="https://www.amazon.in/" target="_blank">
+                Visit Amazon
+            </a>
+        </div>
+
+        <!-- Flipkart -->
+        <div class="featured-card">
+            <div class="featured-icon">🛒</div>
+            <h3>Flipkart Offers</h3>
+            <p>Find electronics, fashion and more great deals.</p>
+
+            <a href="https://www.flipkart.com/" target="_blank">
+                Visit Flipkart
+            </a>
+        </div>
+
+        <!-- Myntra -->
+        <div class="featured-card">
+            <div class="featured-icon">👗</div>
+            <h3>Myntra Fashion</h3>
+            <p>Discover trending fashion and accessories.</p>
+
+            <a href="https://www.myntra.com/" target="_blank">
+                Visit Myntra
+            </a>
+        </div>
+
+        <!-- Meesho -->
+        <div class="featured-card">
+            <div class="featured-icon">🛍️</div>
+            <h3>Meesho Collection</h3>
+            <p>Shop affordable fashion and lifestyle products.</p>
+
+            <a href="https://www.meesho.com/" target="_blank">
+                Visit Meesho
+            </a>
+        </div>
+
+        <!-- Nykaa -->
+        <div class="featured-card">
+            <div class="featured-icon">💄</div>
+            <h3>Nykaa Beauty</h3>
+            <p>Explore makeup, skincare and beauty products.</p>
+
+            <a href="https://www.nykaa.com/" target="_blank">
+                Visit Nykaa
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- About Section -->
+<section class="about-section">
+
+    <h2>About Shopping Hub</h2>
+
+    <p>
+        Shopping Hub is a simple platform where you can discover
+        your favorite shopping websites in one place.
+        Explore fashion, beauty, electronics, home products and more.
+    </p>
+
+</section>
+
+
+<!-- Contact Section -->
+<section class="contact-section">
+
+    <h2>Contact Us</h2>
+
+    <div class="contact-container">
+
+        <div class="contact-card">
+            <div class="contact-icon">📧</div>
+            <h3>Email</h3>
+            <p>shoppinghub@gmail.com</p>
+        </div>
+
+        <div class="contact-card">
+            <div class="contact-icon">📞</div>
+            <h3>Phone</h3>
+            <p>+91 98765 43210</p>
+        </div>
+
+        <div class="contact-card">
+            <div class="contact-icon">📍</div>
+            <h3>Location</h3>
+            <p>India</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- Main -->
+    <main>
+
+        <!-- Hero Banner -->
+<section class="hero">
+
+    <div class="hero-content">
+        <h1>Shop Everything in One Place</h1>
+
+        <p>
+            Discover fashion, beauty, electronics and more
+            from your favorite shopping websites.
+        </p>
+
+        <a href="#shopping" class="hero-button">
+            Start Shopping
+        </a>
+    </div>
+
+</section>
+
+        <!-- Search -->
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search shopping websites...">
+            <button onclick="searchWebsite()">🔍 Search</button>
+        </div>
+
+
+        <h2>Popular Shopping Websites</h2>
+
+        <!-- Categories Section -->
+<section class="categories">
+
+    <h2>Shop by Category</h2>
+
+    <a href="https://www.myntra.com/" target="_blank" class="category-card">
+    <div class="category-icon">👗</div>
+    <h3>Fashion</h3>
+    <p>Clothes, Shoes & Accessories</p>
+</a>
+<a href="https://www.nykaa.com/" target="_blank" class="category-card">
+    <div class="category-icon">💄</div>
+    <h3>Beauty</h3>
+    <p>Makeup, Skincare & Beauty</p>
+</a>
+
+       <a href="https://www.amazon.in/" target="_blank" class="category-card">
+    <div class="category-icon">📱</div>
+    <h3>Electronics</h3>
+    <p>Mobiles, Laptops & Gadgets</p>
+</a>
+
+       <a href="https://www.flipkart.com/" target="_blank" class="category-card">
+    <div class="category-icon">🏠</div>
+    <h3>Home</h3>
+    <p>Furniture, Decor & Kitchen</p>
+</a>
+
+    </div>
+
+</section>
+
+
+        <!-- Shopping Cards -->
+        <div class="shopping-container">
+
+            <!-- Amazon -->
+            <div class="shop-card">
+                <div class="logo amazon-logo">amazon</div>
+
+                <h3>Amazon</h3>
+
+                <p>Shop electronics, fashion, home & more.</p>
+
+                <a href="https://www.amazon.in/" target="_blank" class="shop-btn">
+    Shop Now
+</a>
+            </div>
+
+
+            <!-- Flipkart -->
+            <div class="shop-card">
+                <div class="logo flipkart-logo">Flipkart</div>
+
+                <h3>Flipkart</h3>
+
+                <p>Explore mobiles, electronics, fashion & more.</p>
+
+                <a href="https://www.flipkart.com/" target="_blank" class="shop-btn">
+    Shop Now
+</a>
+            </div>
+
+
+            <!-- Myntra -->
+            <div class="shop-card">
+                <div class="logo myntra-logo">Myntra</div>
+
+                <h3>Myntra</h3>
+
+                <p>Discover fashion, clothing & accessories.</p>
+
+                <a href="https://www.myntra.com/" target="_blank" class="shop-btn">
+    Shop Now
+</a>
+            </div>
+
+
+            <!-- Meesho -->
+            <div class="shop-card">
+                <div class="logo meesho-logo">Meesho</div>
+
+                <h3>Meesho</h3>
+
+                <p>Shop affordable fashion & lifestyle products.</p>
+
+                <a href="https://www.meesho.com/" target="_blank" class="shop-btn">
+    Shop Now
+</a>
+            </div>
+
+
+            <!-- Nykaa -->
+            <div class="shop-card">
+                <div class="logo nykaa-logo">Nykaa</div>
+
+                <h3>Nykaa</h3>
+
+                <p>Explore beauty, skincare & makeup products.</p>
+
+                <a href="https://www.nykaa.com/" target="_blank" class="shop-btn">
+    Shop Now
+</a>
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- Footer -->
+   <footer>
+
+    <div class="footer-content">
+
+        <div class="footer-about">
+            <h3>🛍️ Shopping Hub</h3>
+            <p>
+                Your one-stop place to discover
+                popular shopping websites.
+            </p>
+        </div>
+
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+
+            <a href="#shopping">Shopping Websites</a><br>
+            <a href="#">Categories</a>
+            <a href="#">About Us</a>
+            <a href="#">Contact Us</a>
+        </div>
+
+
+        <div class="footer-social">
+            <h3>Follow Us</h3>
+
+            <a href="#" target="_blank">📘 Facebook</a>
+            <a href="#" target="_blank">📸 Instagram</a>
+            <a href="#" target="_blank">🐦 Twitter</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Shopping Hub | All Rights Reserved</p>
+    </div>
+
+</footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+```
